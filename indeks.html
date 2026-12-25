@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NALAR-NILAI Siswa</title><meta name="claude:search" content="Asesmen PAI berisi kasus dilema berwaktu dan jurnal muhasabah, bernuansa Islami."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap"><style>
+:root{--bg:#f5f3ec;--card:#fff;--ink:#1d2b26;--mut:#5d6b65;--line:#dcd8cc;--pri:#0f6b52;--soft:#e4f0ea;--warn:#a2560f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:16px}h1{font-size:1.5rem;margin:.2em 0;color:var(--pri)}h2{font-size:1.15rem}h3{font-size:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.kasus{background:var(--soft);border-left:4px solid var(--pri);padding:12px;border-radius:8px}
+button,.btn{font:inherit;border:1px solid var(--pri);background:var(--pri);color:#fff;border-radius:10px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block;margin:4px 4px 0 0}
+button.sec{background:transparent;color:var(--pri)}button:disabled{opacity:.45}
+input[type=text],input[type=number],textarea,select{font:inherit;width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+select,input.sm{width:auto}textarea{min-height:110px}
+label.opt{display:flex;gap:10px;border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0;cursor:pointer}
+label.opt:has(input:checked){border-color:var(--pri);background:var(--soft)}
+.mut{color:var(--mut);font-size:.9rem}.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--soft)}
+.flag{color:var(--warn);font-weight:700}
+nav button{background:transparent;color:var(--pri)}nav button.on{background:var(--pri);color:#fff}
+@media print{body{background:#fff;font-size:12px}nav,button,.noprint{display:none!important}.card{border:0;padding:0}}
+
+:root{--bg:#f7f1df;--card:#fffdf6;--line:#e3d5ac;--pri:#0b5d46;--soft:#eaf1e2;--gold:#b8933f}
+body{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' fill='none' stroke='%23b8933f' stroke-opacity='.22'%3E%3Cpath d='M18 18h28v28H18zM32 12l20 20-20 20-20-20z'/%3E%3C/svg%3E");}
+.hero{background:linear-gradient(160deg,#07402f,#0f7256);color:#fdf6df;border-radius:22px 22px 14px 14px;text-align:center;padding:18px 16px 0;border-bottom:5px solid var(--gold);overflow:hidden}
+.hero h1{color:#f2d98d;font:700 2rem 'Amiri',Georgia,serif;margin:0}.hero p{margin:2px 0}
+.arab{font:1.5rem 'Amiri','Traditional Arabic',serif;direction:rtl}.hero svg{display:block;width:100%;height:64px;margin-top:6px}
+.card{border-top:3px solid var(--gold);box-shadow:0 3px 12px #5a48111a}h2{color:var(--pri);font-family:'Amiri',Georgia,serif;font-size:1.3rem}
+.timer{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#07402f;color:#f2d98d;border-radius:30px;padding:8px 16px;position:sticky;top:8px;z-index:2}
+.timer b{font-size:1.25rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media print{body{background:#fff}.hero{display:none}.card{box-shadow:none}}
+</style></head><body><main><header class="hero"><div class="arab" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h1>NALAR-NILAI</h1><p>Asesmen Pemahaman dan Muhasabah PAI · Kelas VIII</p><svg viewBox="0 0 400 64" preserveAspectRatio="xMidYMax meet" fill="#f2d98d" aria-hidden="true"><path d="M0 64v-8h70V24l6-12 6 12v32h38V44q0-14 24-20 4-12 32-22l24-2 24 2q28 10 32 22 24 6 24 20v12h38V24l6-12 6 12v32h70v8z"/></svg></header><div id="app"></div></main><script>
+const CASES=[{"id": "salat", "judul": "Salat: kerja kelompok", "lvl": "C4 dan C6", "kasus": "Pada hari Kamis, kelompok Rani menyelesaikan proyek penelitian di perpustakaan yang harus dikumpulkan keesokan harinya. Saat azan Zuhur berkumandang, seorang anggota kelompok berpendapat, “Waktu Zuhur berlangsung hingga masuk Ashar, jadi salat dapat ditunda sampai proyek selesai. Kalau kita berhenti sekarang, tugas kelompok terlambat dan nilai kita semua turun.”", "q1": "Analisislah pernyataan anggota kelompok tersebut. Penilaian manakah yang paling tepat?", "o1": ["Benar semuanya. Waktu Zuhur panjang, jadi salat boleh ditunda kapan saja.", "Sebagian benar. Waktu Zuhur memang panjang, tetapi salat di awal waktu lebih utama dan tidak boleh ditunda sampai waktunya habis tanpa alasan yang dibenarkan.", "Salah semuanya. Salat harus dikerjakan tepat saat azan, tidak boleh lebih lambat sedikit pun.", "Tidak ada hubungannya dengan salat, karena tugas kelompok lebih penting."], "q2": "Alasan apa yang paling cocok dengan jawabanmu?", "o2": ["Allah menetapkan waktu salat (QS. An-Nisa [4]: 103), jadi salat boleh dikerjakan di sepanjang waktunya, tetapi lebih baik di awal.", "Kalau sedang bekerja dalam kelompok, salat boleh diganti kapan saja.", "Azan berarti salat harus langsung dikerjakan pada saat itu juga.", "Salat hanya kebiasaan, bukan kewajiban yang punya waktu."], "q4": "Rancanglah solusi yang menyeimbangkan tanggung jawab akademik kelompok dan kewajiban salat di awal waktu. Jelaskan dasar pertimbanganmu dalam 3–5 kalimat.", "lvl4": "C6"}, {"id": "wudhu", "judul": "Wudhu: air sedikit", "lvl": "C4", "kasus": "Dina akan salat Zuhur di sekolah, tetapi air di keran tinggal sedikit. Temannya berkata, “Basahi wajah dan tangan saja, yang penting sempat salat berjamaah.”", "q1": "Analisislah saran teman Dina berdasarkan ketentuan wudhu.", "o1": ["Tepat, karena yang penting salat berjamaah.", "Tidak tepat. Anggota wudhu harus tetap dibasuh atau diusap sesuai perintah Allah (QS. Al-Ma'idah [5]: 6); air yang sedikit dihemat, bukan anggotanya yang dikurangi.", "Tidak tepat, Dina harus langsung bertayamum.", "Tepat, karena wudhu hanya sunah."], "q2": "Alasan apa yang paling cocok dengan jawabanmu?", "o2": ["Dalam keadaan terburu-buru, sebagian anggota wudhu boleh ditinggalkan.", "Air yang sedikit hukumnya sama dengan tidak ada air.", "Selama air masih ada dan dapat dipakai, seluruh rukun wudhu tetap harus dipenuhi; yang dikurangi hanya pemakaian airnya.", "Wudhu hanya untuk kebersihan, jadi cukup membasuh bagian yang kotor."]}, {"id": "sejarah", "judul": "Sejarah: Perjanjian Hudaibiyah", "lvl": "C4 dan C5", "kasus": "Raka kecewa karena timnya kalah dalam pertandingan yang menurutnya tidak adil, dan ingin protes keras. Temannya mengingatkan, “Ingat sikap Rasulullah saat menerima Perjanjian Hudaibiyah.”", "q1": "Analisislah pertimbangan strategis Rasulullah dalam menerima isi Perjanjian Hudaibiyah yang tampak merugikan kaum muslimin.", "o1": ["Karena pasukan muslimin takut berperang.", "Karena perjanjian itu membawa gencatan senjata sekitar sepuluh tahun yang membuka ruang dakwah dan memberi manfaat jangka panjang.", "Karena kaum Quraisy memenangkan perang.", "Karena Rasulullah ingin menghindari kota Makkah selamanya."], "q2": "Alasan apa yang paling cocok dengan jawabanmu?", "o2": ["Mengalah selalu merupakan pilihan terbaik dalam keadaan apa pun.", "Kaum muslimin tidak punya pilihan karena pasti kalah jika berperang.", "Kaum Quraisy sebagai pemenang berhak menentukan seluruh isi perjanjian.", "Keputusan yang bijak menimbang manfaat jangka panjang, bukan hanya kemenangan atau harga diri sesaat."], "q4": "Nilailah: apakah sikap Raka yang ingin langsung protes keras sudah sesuai dengan teladan itu? Jelaskan dalam 3–5 kalimat.", "lvl4": "C5"}],J=["Apa kejadian minggu ini saat kamu harus memilih antara menjalankan misi dan hal lain?", "Apa yang akhirnya kamu pilih? Tulis apa adanya.", "Apa yang kamu rasakan sebelum dan sesudah memilih?", "Kenapa kamu memilih itu? Tulis alasan yang sebenarnya.", "Apa satu langkah kecil yang akan kamu coba minggu depan?"],YK=["Yakin", "Ragu", "Menebak"],YKD={"Yakin": "Aku bisa menjelaskan alasannya kepada teman.", "Ragu": "Aku condong ke jawaban ini, tapi belum bisa menjelaskannya.", "Menebak": "Aku memilih tanpa alasan."};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}};
+function copy(t,btn){const done=()=>btn.textContent='Tersalin';const fb=()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();if(ok)done();else btn.textContent='Gagal, salin manual dari kotak'};navigator.clipboard?navigator.clipboard.writeText(t).then(done,fb):fb()}
+function dl(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;document.body.appendChild(a);a.click();a.remove()}
+
+let S=load('nn_siswa',{kode:'',done:{},cur:null,out:{}});
+const keep=()=>save('nn_siswa',S), app=$('#app');
+const enc=o=>'NN1.'+btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o))))+'.END';
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function home(){
+ S.cur=null;keep();
+ clearInterval(tick);app.innerHTML=`<div class="card"><p><b>Assalamu’alaikum.</b> Niatkan belajar karena Allah, lalu jawablah dengan jujur.</p><label><b>Kode siswa</b> <span class="mut">(dari guru, bukan nama)</span><input type="text" id="kode" maxlength="20" value="${esc(S.kode)}" placeholder="contoh: S07"></label><p class="mut" id="msg"></p></div>
+ <div class="card"><h2>Jalur Nalar</h2><p class="mut">Sekitar 15–20 menit per kasus. Jawaban yang sudah dikirim tidak bisa diubah. Waktu tiap butir dicatat, tetapi tidak ada batas waktu, jadi tidak perlu terburu-buru.</p>${CASES.map((c,i)=>`<button data-c="${i}" class="${S.done[S.kode+'|'+c.id]?'sec':''}">${esc(c.judul)}${S.done[S.kode+'|'+c.id]?' ✓':''}</button>`).join('')}</div>
+ <div class="card"><h2>Jalur Nilai</h2><p class="mut">Jurnal muhasabah, diisi di akhir pekan.</p><button id="jur">Isi jurnal</button></div>`;
+ $('#kode').oninput=e=>{S.kode=e.target.value.trim().toUpperCase();keep()};
+ $('#kode').onchange=home;
+ const need=()=>{if(S.kode)return false;$('#msg').textContent='Isi kode siswa dulu, ya.';$('#kode').focus();return true};
+ app.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{if(need())return;const i=+b.dataset.c,c=CASES[i],k=S.kode+'|'+c.id;
+   if(S.done[k])return finish(S.done[k],'Kamu sudah mengerjakan kasus ini.');
+   S.cur={i,step:1,t:0,o1:shuffle(c.o1.length),o2:shuffle(c.o2.length),a:{}};keep();quiz()});
+ $('#jur').onclick=()=>{if(!need())journal()};
+}
+let tick=0;
+const detik=()=>Math.max(0,Math.round((Date.now()-S.cur.mark)/1000));
+function quiz(){
+ const u=S.cur,c=CASES[u.i],n=u.step;if(!u.mark){u.mark=Date.now();keep()}
+ u.tq=u.tq||[];
+ const total=c.q4?4:3;
+ const radios=(opts,order)=>order.map(x=>`<label class="opt"><input type="radio" name="o" value="${x}"><span>${esc(opts[x])}</span></label>`).join('');
+ let q,body;
+ if(n==1){q=c.q1;body=radios(c.o1,u.o1)}
+ if(n==2){q=c.q2;body=`<p class="mut">Jawabanmu tadi: ${esc(c.o1[u.a.j])}</p>`+radios(c.o2,u.o2)}
+ if(n==3){q='Seberapa yakin kamu dengan jawabanmu?';body=YK.map(y=>`<label class="opt"><input type="radio" name="o" value="${y}"><span><b>${y}</b><br><span class="mut">${YKD[y]}</span></span></label>`).join('')}
+ if(n==4){q=c.q4;body=`<textarea id="txt" placeholder="Tulis jawabanmu di sini">${esc(u.draft||'')}</textarea>`}
+ app.innerHTML=`<div class="timer"><span>⏱ Waktu butir ini</span><b id="dtk">${detik()} detik</b></div><div class="card"><p class="mut">${esc(c.judul)} · Butir ${n} dari ${total}</p><p class="kasus">${esc(c.kasus)}</p><h3>${esc(q)}</h3>${body}<button id="next" disabled>${n==total?'Kirim':'Lanjut'}</button></div>`;
+ const next=$('#next'),txt=$('#txt');
+ clearInterval(tick);tick=setInterval(()=>$('#dtk').textContent=detik()+' detik',250);
+ if(txt){next.disabled=!txt.value.trim();txt.oninput=()=>{u.draft=txt.value;next.disabled=!txt.value.trim();keep()}}
+ app.querySelectorAll('[name=o]').forEach(r=>r.onchange=()=>next.disabled=false);
+ next.onclick=()=>{
+  const v=txt?txt.value.trim():$('[name=o]:checked').value;
+  u.tq[n-1]=detik();u.mark=0;clearInterval(tick);
+  if(n<=2){u.a[n==1?'j':'a']=+v}
+  if(n==3)u.a.y=v; if(n==4)u.a.u=v;
+  if(n<total){u.step++;keep();quiz();scrollTo(0,0);return}
+  const code=enc({v:1,tp:'nalar',kode:S.kode,kasus:c.id,...u.a,t:u.tq[0]+u.tq[1],tq:u.tq,tgl:new Date().toISOString().slice(0,10)});
+  S.done[S.kode+'|'+c.id]=code;S.cur=null;keep();finish(code,'Alhamdulillah, selesai!');
+ };
+}
+function journal(){
+ const key='j|'+S.kode;S.out[key]=S.out[key]||{m:'',j:[]};const d=S.out[key];
+ app.innerHTML=`<div class="card"><h2>Jurnal Muhasabah</h2><div class="kasus">Jurnal ini tidak masuk nilai rapor. Tidak ada jawaban benar atau salah. Menulis kegagalan dengan jujur justru dihargai.</div>
+ <p><label>Misi minggu ini<input type="text" id="m" value="${esc(d.m)}" placeholder="contoh: salat Zuhur di awal waktu selama di sekolah"></label></p>
+ ${J.map((q,i)=>`<p><label><b>${i+1}. ${esc(q)}</b><textarea data-i="${i}">${esc(d.j[i]||'')}</textarea></label></p>`).join('')}
+ <button id="send">Selesai</button> <button class="sec" id="back">Kembali</button><p class="mut" id="msg"></p></div>`;
+ $('#m').oninput=e=>{d.m=e.target.value;keep()};
+ app.querySelectorAll('textarea').forEach(t=>t.oninput=()=>{d.j[+t.dataset.i]=t.value;keep()});
+ $('#back').onclick=home;
+ $('#send').onclick=()=>{if(J.some((q,i)=>!(d.j[i]||'').trim())){$('#msg').textContent='Masih ada pertanyaan yang kosong.';return}
+  const code=enc({v:1,tp:'jurnal',kode:S.kode,m:d.m,j:d.j,tgl:new Date().toISOString().slice(0,10)});delete S.out[key];keep();finish(code,'Jurnalmu sudah siap dikirim.')};
+}
+function finish(code,title){
+ app.innerHTML=`<div class="card"><h2>${esc(title)}</h2><p><b>Satu langkah lagi:</b> kirim kode di bawah ini ke gurumu secara pribadi.</p><textarea readonly id="code">${code}</textarea>
+ <button id="cp">Salin kode</button><a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(code)}">Kirim lewat WhatsApp</a><button class="sec" id="back">Kembali</button></div>`;
+ $('#cp').onclick=e=>copy(code,e.target);$('#code').onfocus=e=>e.target.select();$('#back').onclick=home;scrollTo(0,0);
+}
+S.cur?quiz():home();
+
+</script></body></html>
