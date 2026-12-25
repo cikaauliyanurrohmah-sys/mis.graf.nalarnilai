@@ -3,134 +3,211 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NALAR-NILAI | Asesmen PAI</title>
-<meta name="description" content="Asesmen PAI berbasis kasus dilema, berwaktu, dan jurnal muhasabah bernuansa Islami.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NALAR-NILAI | Islamic Learning Experience</title>
+<meta name="theme-color" content="#071c17">
 <style>
-:root {
-  --bg:#f5f3ec;
-  --card:#ffffff;
-  --ink:#1d2b26;
-  --muted:#68766d;
-  --pri:#126b52;
-  --soft:#e8f3ed;
-  --gold:#b8933f;
-  --line:#d9e2da;
-  --red:#b94b43;
+:root{
+--bg:#071c17;
+--panel:#0d2921;
+--panel2:#12372b;
+--gold:#d6b56d;
+--gold2:#f1d99e;
+--cream:#f4efdf;
+--muted:#a6b9ad;
+--line:#29483b;
+--green:#267558;
 }
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
-  margin:0;background:var(--bg);color:var(--ink);
-  font:16px/1.6 system-ui,sans-serif;
+margin:0;background:var(--bg);color:var(--cream);
+font-family:Georgia,'Times New Roman',serif;
+line-height:1.7;
 }
-header{
-  background:linear-gradient(135deg,#07533f,#14765b);
-  color:white;padding:35px 20px;text-align:center;
+button,input,textarea{font:inherit}
+.hero{
+position:relative;overflow:hidden;text-align:center;
+padding:65px 20px 55px;
+background:
+radial-gradient(ellipse at center,#174b37 0%,#0c2b21 48%,#071c17 100%);
+border-bottom:1px solid var(--line);
 }
-header .arab{font-size:25px;margin-bottom:12px}
-header h1{margin:0;font-size:30px;letter-spacing:2px}
-header p{margin:8px auto 0;max-width:600px;color:#e4eee8}
-main{max-width:850px;margin:25px auto;padding:0 15px}
+.hero:before,.hero:after{
+content:"✦  ❖  ✧  ❖  ✦";
+position:absolute;color:#d6b56d33;
+font-size:75px;letter-spacing:18px;
+top:20px;left:-20px;transform:rotate(-20deg);
+}
+.hero:after{left:auto;right:-20px;transform:rotate(20deg)}
+.bismillah{font-size:29px;color:var(--gold2);margin-bottom:20px}
+.brand{
+font-size:clamp(38px,7vw,65px);
+letter-spacing:7px;color:var(--gold2);
+margin:0;font-weight:normal;
+}
+.tagline{
+color:var(--muted);font-family:Arial,sans-serif;
+font-size:13px;letter-spacing:3px;text-transform:uppercase;
+}
+.gold-line{width:85px;height:2px;background:var(--gold);margin:22px auto}
+.hero-desc{max-width:580px;margin:auto;color:#d3dfd4}
+main{max-width:850px;margin:35px auto;padding:0 17px}
 .card{
-  background:var(--card);border:1px solid var(--line);
-  border-radius:16px;padding:22px;margin-bottom:18px;
-  box-shadow:0 3px 12px #163b2510;
+background:linear-gradient(145deg,#103126,#0b241d);
+border:1px solid var(--line);
+border-radius:15px;padding:25px;margin-bottom:20px;
+box-shadow:0 12px 35px #0003;
 }
-h2{font-size:20px;margin:0 0 12px;color:var(--pri)}
-h3{font-size:17px;margin:0 0 10px}
-.muted{color:var(--muted);font-size:14px}
+h2{color:var(--gold2);font-weight:normal;font-size:23px;margin:0 0 14px}
+h3{color:var(--cream);font-size:18px;font-weight:normal}
+p{margin-top:8px}
+.muted{color:var(--muted);font:13px/1.7 Arial,sans-serif}
+.eyebrow{
+color:var(--gold);font:11px Arial,sans-serif;
+letter-spacing:3px;text-transform:uppercase;
+}
+.intro{text-align:center}
+.intro .symbol{font-size:34px;color:var(--gold)}
 .timer{
-  display:flex;justify-content:space-between;align-items:center;
-  border-top:3px solid var(--gold);
+display:flex;justify-content:space-between;align-items:center;
+border-color:#826b3d;
 }
-#clock{font-size:27px;font-weight:800;color:var(--pri)}
-.question{padding:18px 0;border-bottom:1px solid var(--line)}
-.question:last-child{border:0}
-.number{color:var(--gold);font-weight:800;font-size:13px}
+#clock{font: bold 29px Arial,sans-serif;color:var(--gold2)}
 .case{
-  background:var(--soft);padding:14px;border-radius:10px;
-  margin:12px 0;
+background:#071e18;border-left:3px solid var(--gold);
+padding:15px 17px;margin:15px 0;border-radius:0 9px 9px 0;
+color:#d8e3d9;font-family:Arial,sans-serif;font-size:14px;
 }
+.question{padding:20px 0;border-bottom:1px solid var(--line)}
+.question:last-child{border:0}
+.number{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:2px}
+.question h3{margin:8px 0}
+.question p{font-family:Arial,sans-serif;font-size:14px}
 label.option{
-  display:block;padding:12px;border:1px solid var(--line);
-  border-radius:10px;margin:8px 0;cursor:pointer;
+display:block;background:#102c22;border:1px solid #315342;
+padding:12px 14px;margin:9px 0;border-radius:9px;
+font:14px/1.5 Arial,sans-serif;cursor:pointer;
+transition:.2s;
 }
+label.option:hover{border-color:var(--gold)}
 label.option:has(input:checked){
-  border-color:var(--pri);background:var(--soft);
+background:#244936;border-color:var(--gold);color:var(--gold2);
 }
-input[type=radio]{accent-color:var(--pri);margin-right:8px}
+input[type=radio],input[type=checkbox]{
+accent-color:var(--gold);margin-right:9px;
+}
 textarea{
-  width:100%;min-height:110px;padding:12px;
-  border:1px solid var(--line);border-radius:10px;
-  font:inherit;resize:vertical;
+width:100%;min-height:115px;padding:14px;
+border:1px solid var(--line);border-radius:9px;
+background:#071e18;color:var(--cream);
+font:14px/1.6 Arial,sans-serif;resize:vertical;
 }
+textarea:focus{outline:1px solid var(--gold)}
 button{
-  border:0;border-radius:10px;padding:12px 20px;
-  background:var(--pri);color:white;font:inherit;
-  font-weight:700;cursor:pointer;
+background:linear-gradient(135deg,#d6b56d,#a88742);
+color:#10251b;border:0;border-radius:8px;
+padding:13px 22px;font:bold 13px Arial,sans-serif;
+letter-spacing:1px;cursor:pointer;
 }
-button.secondary{background:#e8eee9;color:var(--pri)}
-button:disabled{opacity:.5;cursor:not-allowed}
-.actions{display:flex;gap:10px;flex-wrap:wrap}
-#result{display:none}
-.score{font-size:36px;font-weight:800;color:var(--pri)}
-footer{text-align:center;padding:25px;color:var(--muted);font-size:13px}
+button:hover{filter:brightness(1.12)}
+button.secondary{
+background:#193c2d;color:var(--gold2);
+border:1px solid var(--gold);
+}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.result{display:none;text-align:center}
+.score{font-size:52px;color:var(--gold2)}
+.result p{font-family:Arial,sans-serif}
+footer{
+text-align:center;padding:40px 15px;
+border-top:1px solid var(--line);
+color:var(--muted);font-size:13px;
+}
+footer .arab{font-size:25px;color:var(--gold)}
+@media(max-width:600px){
+.hero{padding:48px 15px}
+.card{padding:19px}
+.timer{gap:10px}
+.brand{letter-spacing:4px}
+}
 @media print{
-  header{background:#fff;color:#000}
-  header p{color:#333}
-  button,.timer{display:none}
-  body{background:white}
-  .card{box-shadow:none;break-inside:avoid}
+body{background:white;color:#222}
+.card{background:white;color:#222;border:1px solid #ccc;box-shadow:none}
+h2,h3,p,.muted,.case{color:#222}
+.hero{background:white;color:#222}
+.brand,.bismillah{color:#222}
+button,.timer{display:none}
 }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="arab">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-  <h1>NALAR-NILAI</h1>
-  <p>Asesmen Pendidikan Agama Islam Berbasis Dilema Moral dan Muhasabah Diri</p>
+<header class="hero">
+<div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+<div class="eyebrow">Islamic Learning Experience</div>
+<h1 class="brand">NALAR-NILAI</h1>
+<div class="gold-line"></div>
+<p class="tagline">Berpikir · Bernilai · Berakhlak</p>
+<p class="hero-desc">
+Mengintegrasikan kemampuan berpikir kritis dengan nilai-nilai
+Islam dalam menghadapi dilema kehidupan.
+</p>
 </header>
 
 <main>
 
+<section class="card intro">
+<div class="symbol">۞</div>
+<div class="eyebrow">Welcome to Nalar-Nilai</div>
+<h2>Assalamu'alaikum Warahmatullahi Wabarakatuh</h2>
+<p>
+Selamat datang di ruang pembelajaran reflektif NALAR-NILAI.
+Di sini, kamu diajak untuk menganalisis persoalan,
+mempertimbangkan nilai-nilai Islam, dan mengambil keputusan
+secara bijaksana.
+</p>
+<p class="muted">
+Bacalah setiap kasus dengan cermat. Jawablah dengan penuh
+kesadaran dan kejujuran.
+</p>
+</section>
+
 <section class="card">
-  <h2>Assalamu'alaikum, selamat datang!</h2>
-  <p>
-    NALAR-NILAI mengajak kamu bukan hanya memahami nilai-nilai
-    Islam, tetapi juga menggunakannya dalam mengambil keputusan
-    ketika menghadapi persoalan kehidupan sehari-hari.
-  </p>
-  <p class="muted">
-    Petunjuk: Bacalah setiap kasus dengan cermat, pilih jawaban
-    yang paling tepat, kemudian tuliskan refleksi diri melalui
-    jurnal muhasabah.
-  </p>
+<div class="eyebrow">Assessment Guide</div>
+<h2>Petunjuk Pengerjaan</h2>
+<ul class="muted">
+<li>Waktu pengerjaan adalah 15 menit.</li>
+<li>Terdapat lima kasus dilema moral.</li>
+<li>Pilih satu jawaban paling tepat untuk setiap kasus.</li>
+<li>Lengkapi tiga pertanyaan refleksi diri.</li>
+<li>Jawablah secara mandiri dan jujur.</li>
+</ul>
 </section>
 
 <section class="card timer">
-  <div>
-    <strong>Waktu pengerjaan</strong>
-    <div class="muted">Batas waktu 15 menit</div>
-  </div>
-  <div id="clock">15:00</div>
+<div>
+<div class="eyebrow">Time Remaining</div>
+<strong>Waktu Pengerjaan</strong>
+</div>
+<div id="clock">15:00</div>
 </section>
 
 <form id="assessment">
 
 <section class="card">
-<h2>Bagian I — Asesmen Berbasis Dilema</h2>
-<p class="muted">Pilih satu jawaban terbaik pada setiap kasus.</p>
+<div class="eyebrow">Part I · Critical Thinking</div>
+<h2>Asesmen Berbasis Dilema</h2>
+<p class="muted">Analisis situasi dan tentukan keputusan yang paling tepat.</p>
 
 <div class="question">
-<span class="number">KASUS 01</span>
-<h3>Kejujuran di Tengah Tekanan</h3>
+<span class="number">CASE 01 — KEJUJURAN</span>
+<h3>Ketika Kebenaran Diuji</h3>
 <div class="case">
 Seorang mahasiswa mengetahui bahwa temannya melakukan
-kecurangan dalam mengerjakan tugas kelompok. Temannya meminta
-agar kejadian tersebut dirahasiakan karena khawatir mendapat
-sanksi. Sementara itu, kejujuran merupakan prinsip yang harus
-dijaga dalam Islam.
+kecurangan dalam tugas kelompok. Temannya meminta agar
+kejadian tersebut dirahasiakan karena khawatir mendapat sanksi.
+Sementara itu, kejujuran merupakan prinsip yang harus dijaga.
 </div>
 <p><b>Keputusan yang paling tepat adalah ...</b></p>
 <label class="option"><input type="radio" name="q1" value="A"> Membiarkan tindakan tersebut demi menjaga pertemanan.</label>
@@ -140,12 +217,12 @@ dijaga dalam Islam.
 </div>
 
 <div class="question">
-<span class="number">KASUS 02</span>
-<h3>Menjaga Amanah</h3>
+<span class="number">CASE 02 — AMANAH</span>
+<h3>Kepercayaan dan Tanggung Jawab</h3>
 <div class="case">
-Kamu dipercaya menjadi bendahara kegiatan. Setelah melakukan
-pemeriksaan, ternyata terdapat kelebihan uang kas yang belum
-tercatat. Tidak ada orang lain yang mengetahui hal tersebut.
+Kamu dipercaya menjadi bendahara kegiatan. Setelah pemeriksaan,
+terdapat kelebihan uang kas yang belum tercatat. Tidak ada
+orang lain yang mengetahui hal tersebut.
 </div>
 <p><b>Sikap yang mencerminkan nilai amanah adalah ...</b></p>
 <label class="option"><input type="radio" name="q2" value="A"> Menggunakan uang tersebut untuk kepentingan pribadi.</label>
@@ -155,12 +232,12 @@ tercatat. Tidak ada orang lain yang mengetahui hal tersebut.
 </div>
 
 <div class="question">
-<span class="number">KASUS 03</span>
-<h3>Bijak dalam Bermedia Sosial</h3>
+<span class="number">CASE 03 — TABAYYUN</span>
+<h3>Bijak di Ruang Digital</h3>
 <div class="case">
-Kamu menerima berita yang berisi tuduhan negatif terhadap
-seseorang. Berita tersebut sedang ramai dibicarakan dan banyak
-orang meminta kamu ikut menyebarkannya.
+Kamu menerima berita berisi tuduhan negatif terhadap seseorang.
+Berita tersebut ramai dibicarakan dan banyak orang meminta
+kamu ikut menyebarkannya.
 </div>
 <p><b>Perilaku yang sesuai dengan ajaran Islam adalah ...</b></p>
 <label class="option"><input type="radio" name="q3" value="A"> Langsung menyebarkannya agar orang lain mengetahui.</label>
@@ -170,28 +247,28 @@ orang meminta kamu ikut menyebarkannya.
 </div>
 
 <div class="question">
-<span class="number">KASUS 04</span>
-<h3>Empati dan Kepedulian Sosial</h3>
+<span class="number">CASE 04 — KEPEDULIAN</span>
+<h3>Empati dalam Kehidupan Sosial</h3>
 <div class="case">
 Seorang teman mengalami kesulitan ekonomi sehingga tidak
 mampu memenuhi kebutuhan kuliahnya. Kamu memiliki kemampuan
-untuk membantu, tetapi khawatir bantuan tersebut akan
-dimanfaatkan secara tidak tepat.
+untuk membantu, tetapi khawatir bantuan tersebut dimanfaatkan
+secara tidak tepat.
 </div>
 <p><b>Tindakan yang paling mencerminkan nilai kepedulian adalah ...</b></p>
 <label class="option"><input type="radio" name="q4" value="A"> Mengabaikan karena masalah tersebut bukan tanggung jawabmu.</label>
 <label class="option"><input type="radio" name="q4" value="B"> Membicarakan kondisi ekonominya kepada orang lain.</label>
-<label class="option"><input type="radio" name="q4" value="C"> Membantu sesuai kemampuan dengan cara yang bijak dan tetap menjaga martabatnya.</label>
+<label class="option"><input type="radio" name="q4" value="C"> Membantu sesuai kemampuan dengan cara bijak dan menjaga martabatnya.</label>
 <label class="option"><input type="radio" name="q4" value="D"> Memaksanya menerima bantuan di depan banyak orang.</label>
 </div>
 
 <div class="question">
-<span class="number">KASUS 05</span>
-<h3>Istiqamah dalam Kebaikan</h3>
+<span class="number">CASE 05 — ISTIQAMAH</span>
+<h3>Konsistensi dalam Kebaikan</h3>
 <div class="case">
-Kamu memiliki jadwal belajar dan ibadah yang sudah disusun.
-Namun, kesibukan organisasi dan hiburan sering membuatmu
-menunda kewajiban serta kehilangan kedisiplinan.
+Kamu memiliki jadwal belajar dan ibadah. Namun, kesibukan
+organisasi dan hiburan sering membuatmu menunda kewajiban
+serta kehilangan kedisiplinan.
 </div>
 <p><b>Langkah terbaik untuk memperbaiki keadaan adalah ...</b></p>
 <label class="option"><input type="radio" name="q5" value="A"> Menghentikan seluruh aktivitas karena merasa gagal.</label>
@@ -202,143 +279,123 @@ menunda kewajiban serta kehilangan kedisiplinan.
 </section>
 
 <section class="card">
-<h2>Bagian II — Jurnal Muhasabah</h2>
+<div class="eyebrow">Part II · Self Reflection</div>
+<h2>Jurnal Muhasabah</h2>
 <p class="muted">
-Tidak ada jawaban benar atau salah pada bagian refleksi ini.
-Tuliskan jawaban dengan jujur berdasarkan pengalaman dan
-kesadaran diri.
+Muhasabah merupakan proses mengevaluasi diri untuk mengenali
+kekurangan dan memperbaiki perilaku.
 </p>
 
 <div class="question">
-<h3>1. Nilai Islam yang Perlu Saya Perbaiki</h3>
-<p>Apa nilai yang paling perlu kamu perbaiki dalam kehidupan sehari-hari? Mengapa?</p>
-<textarea name="j1" placeholder="Tuliskan refleksi kamu di sini..." required></textarea>
+<h3>01. Kesadaran Diri</h3>
+<p>Nilai Islam apa yang paling perlu kamu perbaiki dalam kehidupan sehari-hari? Mengapa?</p>
+<textarea name="j1" placeholder="Tuliskan refleksimu..." required></textarea>
 </div>
 
 <div class="question">
-<h3>2. Evaluasi Diri</h3>
-<p>Pernahkah kamu berada dalam situasi yang menguji kejujuran, amanah, atau tanggung jawab? Bagaimana kamu menghadapinya?</p>
-<textarea name="j2" placeholder="Ceritakan pengalaman dan pembelajaranmu..." required></textarea>
+<h3>02. Evaluasi Pengalaman</h3>
+<p>Pernahkah kamu menghadapi situasi yang menguji kejujuran, amanah, atau tanggung jawab? Bagaimana kamu menghadapinya?</p>
+<textarea name="j2" placeholder="Ceritakan pengalamanmu..." required></textarea>
 </div>
 
 <div class="question">
-<h3>3. Komitmen Perubahan</h3>
+<h3>03. Komitmen Perubahan</h3>
 <p>Perubahan nyata apa yang akan kamu lakukan setelah mengikuti asesmen ini?</p>
-<textarea name="j3" placeholder="Mulai dari perubahan kecil yang akan kamu lakukan..." required></textarea>
+<textarea name="j3" placeholder="Tuliskan komitmen dan langkah nyatamu..." required></textarea>
 </div>
 </section>
 
 <section class="card">
+<div class="eyebrow">Final Confirmation</div>
 <h2>Konfirmasi Pengerjaan</h2>
 <label class="option">
 <input type="checkbox" id="confirm" required>
-Saya mengerjakan asesmen ini dengan jujur dan bertanggung jawab.
+Saya mengerjakan asesmen ini secara jujur dan bertanggung jawab.
 </label>
 <div class="actions">
-<button type="submit" id="submitBtn">Kirim Jawaban</button>
-<button type="button" class="secondary" onclick="window.print()">Cetak Halaman</button>
+<button type="submit" id="submitBtn">KIRIM JAWABAN ↗</button>
+<button type="button" class="secondary" onclick="window.print()">CETAK HALAMAN</button>
 </div>
-<p class="muted">Pastikan seluruh jawaban dan jurnal sudah terisi sebelum dikirim.</p>
+<p class="muted">Pastikan seluruh jawaban sudah terisi.</p>
 </section>
 </form>
 
-<section class="card" id="result">
-<h2>Hasil Asesmen</h2>
+<section class="card result" id="result">
+<div class="eyebrow">Assessment Completed</div>
+<div class="symbol">۞</div>
+<h2>Alhamdulillah!</h2>
 <p>Terima kasih telah menyelesaikan asesmen NALAR-NILAI.</p>
-<div class="score" id="score"></div>
+<div class="score" id="score">0</div>
 <p id="feedback"></p>
-<h3>Jawaban dan refleksi diri</h3>
-<p class="muted">Gunakan tombol cetak untuk menyimpan hasil asesmen dan jurnal muhasabah.</p>
-<button onclick="window.print()">Cetak Hasil Asesmen</button>
+<p class="muted">Hasil ini merupakan evaluasi pemahaman pada lima soal pilihan ganda, bukan penilaian keseluruhan kualitas keimanan seseorang.</p>
+<button onclick="window.print()">CETAK HASIL</button>
 </section>
 
 </main>
 
 <footer>
-  <div>النفسُ اللوَّامةُ</div>
-  <p>Evaluasi diri hari ini, perbaiki diri untuk hari esok.</p>
-  <p>© 2026 NALAR-NILAI | Pendidikan Agama Islam</p>
+<div class="arab">وَاللَّهُ أَعْلَمُ بِالصَّوَابِ</div>
+<div class="gold-line"></div>
+<p>NALAR-NILAI · Islamic Learning Experience</p>
+<p>Berpikir dengan Nalar, Bertindak dengan Nilai.</p>
+<p>© 2026 NALAR-NILAI</p>
 </footer>
 
 <script>
-const answers = {
-  q1:"B",
-  q2:"C",
-  q3:"B",
-  q4:"C",
-  q5:"C"
+const answers={
+q1:"B",q2:"C",q3:"B",q4:"C",q5:"C"
 };
-
-let remaining = 15 * 60;
-let finished = false;
-
-const clock = document.getElementById("clock");
-const form = document.getElementById("assessment");
+let remaining=900;
+let finished=false;
+const form=document.getElementById("assessment");
+const clock=document.getElementById("clock");
 
 function updateClock(){
-  const min = Math.floor(remaining / 60);
-  const sec = remaining % 60;
-  clock.textContent =
-    String(min).padStart(2,"0") + ":" +
-    String(sec).padStart(2,"0");
-
-  if(remaining <= 0){
-    clearInterval(timer);
-    clock.textContent = "WAKTU HABIS";
-    finishAssessment(true);
-    return;
-  }
-  remaining--;
+if(finished)return;
+const m=Math.floor(remaining/60);
+const s=remaining%60;
+clock.textContent=String(m).padStart(2,"0")+":"+
+String(s).padStart(2,"0");
+if(remaining<=0){
+clearInterval(timer);
+finishAssessment(true);
+return;
 }
-
-const timer = setInterval(updateClock,1000);
+remaining--;
+}
+const timer=setInterval(updateClock,1000);
 
 function finishAssessment(timeUp=false){
-  if(finished) return;
+if(finished)return;
+if(!timeUp&&!form.reportValidity())return;
+finished=true;
+clearInterval(timer);
 
-  if(!timeUp && !form.reportValidity()) return;
-
-  finished = true;
-  clearInterval(timer);
-
-  let score = 0;
-  let total = Object.keys(answers).length;
-
-  for(const key in answers){
-    const selected = form.querySelector(
-      'input[name="'+key+'"]:checked'
-    );
-    if(selected && selected.value === answers[key]){
-      score++;
-    }
-  }
-
-  const finalScore = Math.round(score / total * 100);
-
-  document.getElementById("score").textContent =
-    finalScore + " / 100";
-
-  document.getElementById("feedback").textContent =
-    finalScore >= 80
-    ? "Sangat baik! Terus kembangkan kemampuan berpikir kritis dan pengamalan nilai-nilai Islam."
-    : finalScore >= 60
-    ? "Baik. Terus tingkatkan pemahaman dan pertimbangan dalam mengambil keputusan."
-    : "Terus belajar dan evaluasi kembali pemahamanmu. Setiap proses adalah kesempatan untuk memperbaiki diri.";
-
-  document.getElementById("result").style.display = "block";
-  document.getElementById("submitBtn").disabled = true;
-
-  document.getElementById("result").scrollIntoView({
-    behavior:"smooth"
-  });
+let score=0;
+for(const key in answers){
+const selected=form.querySelector(
+'input[name="'+key+'"]:checked'
+);
+if(selected&&selected.value===answers[key])score++;
 }
+const finalScore=Math.round(score/5*100);
+document.getElementById("score").textContent=finalScore+"/100";
+document.getElementById("feedback").textContent=
+finalScore>=80
+?"Sangat baik! Terus kembangkan kemampuan berpikir kritis dan pengamalan nilai Islam."
+:finalScore>=60
+?"Baik. Tingkatkan kembali pemahaman dan pertimbangan dalam mengambil keputusan."
+:"Terus belajar dan evaluasi kembali pemahamanmu. Setiap proses adalah kesempatan memperbaiki diri.";
 
+document.getElementById("result").style.display="block";
+document.getElementById("submitBtn").disabled=true;
+document.getElementById("result").scrollIntoView({behavior:"smooth"});
+}
 form.addEventListener("submit",function(e){
-  e.preventDefault();
-  finishAssessment(false);
+e.preventDefault();
+finishAssessment(false);
 });
 </script>
-
 </body>
 </html>
 
